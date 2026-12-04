@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Déclic Sciences – Maths et Physique-Chimie</title>
+<meta name="description" content="Cours, devoirs et exercices corrigés de Maths et Physique-Chimie au programme ivoirien (3ème, Terminale C et D). Accès par niveau, paiement Wave ou MTN MoMo.">
+<meta property="og:title" content="Déclic Sciences – Maths et Physique-Chimie">
+<meta property="og:description" content="Cours, devoirs et exercices corrigés au programme ivoirien, pour le BEPC et le BAC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E⚛️%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F7F4;--surface:#fff;--ink:#0F2A22;--muted:#4C6159;--line:#CFDDD5;--green:#0B7A4B;--orange:#E8710A;--on-orange:#fff;--tint:#E1EFE7;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1A15;--surface:#13261E;--ink:#EAF4EE;--muted:#9DB5A9;--line:#274135;--green:#3FCB8A;--orange:#FF9A3D;--on-orange:#1A0E00;--tint:#17302A}}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:'Bricolage Grotesque',Figtree,sans-serif;line-height:1.1;margin:0}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}
+header b{font:800 1.25rem 'Bricolage Grotesque',sans-serif}
+header a.btn{margin-left:auto}
+.hero{display:grid;gap:28px;grid-template-columns:1.2fr .8fr;align-items:center;padding:36px 0 56px}
+.hero h1{font-size:clamp(2.2rem,6vw,3.7rem);font-weight:800;letter-spacing:-.02em}
+.hero p{color:var(--muted);max-width:46ch;margin:16px 0 26px}
+.hero svg{width:100%;max-width:300px;justify-self:center}
+.btn{display:inline-block;background:var(--orange);color:var(--on-orange);font-weight:600;text-decoration:none;padding:12px 20px;border-radius:10px;border:0;cursor:pointer;font:600 1rem Figtree,sans-serif}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--green);margin-left:8px}
+.btn:focus-visible,.tab:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+section{padding:36px 0}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);margin-bottom:18px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{background:var(--surface);color:var(--ink);border:1.5px solid var(--line);border-radius:99px;padding:8px 18px;font:500 1rem Figtree,sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--bg)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.col h3{font-size:1.2rem;margin-bottom:10px;color:var(--green)}
+.ch{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:10px;}
+.res{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.res a{color:var(--green);font-weight:600;font-size:.9rem;text-decoration:none;border:1.5px solid var(--line);border-radius:99px;padding:4px 12px}
+.res a:hover,.res a:focus-visible{border-color:var(--orange);color:var(--orange);outline:none}
+.res a.ok{background:var(--green);border-color:var(--green);color:var(--bg)}
+.res a.ok:hover,.res a.ok:focus-visible{background:var(--orange);border-color:var(--orange);color:var(--on-orange)}
+.res a.soon{color:var(--muted);font-weight:500;border-style:dashed}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.offer{background:var(--tint);border-radius:14px;padding:20px}
+.offer b{font:800 1.6rem 'Bricolage Grotesque',sans-serif;display:block;margin:6px 0}
+.pay{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.pay span{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:6px 14px;font-weight:600}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.95rem}
+@media(max-width:700px){.hero,.cols{grid-template-columns:1fr}.hero svg{max-width:200px}}
+#login input{display:block;width:100%;max-width:340px;margin-bottom:10px;padding:12px;border:1.5px solid var(--line);border-radius:10px;font:inherit;background:var(--surface);color:var(--ink)}
+#liste button{display:block;width:100%;text-align:left;margin-bottom:8px;padding:12px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);font:600 1rem Figtree,sans-serif;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<svg width="40" height="40" viewBox="0 0 120 120" aria-hidden="true"><use href="#logo"/></svg>
+<b>Déclic Sciences</b>
+<a href="#mescours" style="margin-left:auto;color:var(--green);font-weight:600">Mes cours</a>
+<a class="btn" style="margin-left:0" href="#" data-wa="Bonjour, je veux rejoindre la chaîne Déclic Sciences.">Rejoindre</a>
+</header>
+
+<div class="hero">
+<div>
+<h1>Maths et Physique-Chimie, du cours au déclic.</h1>
+<p>Vidéos et fiches PDF au programme ivoirien, pour le BEPC et le BAC. Regarde à ton rythme, révise avec les exercices corrigés.</p>
+<a class="btn" href="#cours">Voir les cours</a><a class="btn alt" href="#offres">Prix de l’accès</a>
+</div>
+<svg viewBox="0 0 120 120" role="img" aria-label="Logo Déclic Sciences : un atome autour d’une courbe"><symbol id="logo" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="var(--green)"/><ellipse cx="60" cy="60" rx="42" ry="16" fill="none" stroke="#fff" stroke-width="4" transform="rotate(-30 60 60)"/><path d="M26 82 C44 82 46 38 62 38 C78 38 80 62 96 62" fill="none" stroke="#FFB05A" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="60" r="8" fill="#fff"/><circle cx="92" cy="40" r="6" fill="#FFB05A"/></symbol><use href="#logo"/></svg>
+</div>
+
+<section id="prof">
+<div class="offer"><h2>Glede Dekongnon Henri Joel</h2>
+<p style="margin:0">Élève ingénieur à l’INP-HB (Institut National Polytechnique Houphouët-Boigny). J’enseigne les Maths et la Physique-Chimie avec des méthodes simples, des exemples du programme ivoirien et des exercices corrigés pas à pas.</p></div>
+</section>
+
+<section id="mescours">
+<h2>Mes cours (élèves inscrits)</h2>
+<div class="offer">
+<form id="login">
+<p style="margin-top:0">Connecte-toi avec l’e-mail et le mot de passe reçus après ton paiement.</p>
+<input id="mail" type="email" placeholder="Adresse e-mail" autocomplete="username" required>
+<input id="mdp" type="password" placeholder="Mot de passe" autocomplete="current-password" required>
+<button class="btn" type="submit">Se connecter</button>
+</form>
+<div id="espace" hidden><div id="liste"></div><button class="btn" id="sortir" type="button">Se déconnecter</button></div>
+<p id="msg" role="status" style="margin-bottom:0"></p>
+</div>
+</section>
+
+<section id="cours">
+<h2>Les cours</h2>
+<div class="tabs" id="tabs" role="group" aria-label="Niveau"></div>
+<div id="acces" class="offer" style="margin-bottom:22px"></div>
+<div class="cols">
+<div class="col"><h3>Mathématiques</h3><div id="maths"></div></div>
+<div class="col"><h3>Physique-Chimie</h3><div id="pc"></div></div>
+</div>
+</section>
+
+<section id="offres">
+<h2>Un accès par niveau</h2>
+<div class="offers">
+<div class="offer">3ème (BEPC)<b>1 000 FCFA</b>Cours, devoirs, corrigés et fiches. Contenu en préparation.</div>
+<div class="offer">Terminale D (BAC)<b>1 500 FCFA</b>Cours, devoirs, corrigés, fiches d’exercices et situations complexes, ajoutés chapitre par chapitre.</div>
+<div class="offer">Terminale C (BAC)<b>2 000 FCFA</b>Le même contenu pour la Terminale C. Contenu en préparation.</div>
+
+</div>
+<p>Paie par Wave ou MTN MoMo au <b>05 46 54 56 43</b>, puis envoie la capture du paiement sur WhatsApp pour recevoir ton e-mail de connexion et ton mot de passe.</p>
+<div class="pay"><span>Wave</span><span>MTN MoMo</span></div>
+</section>
+
+<footer>© Déclic Sciences · Glede Dekongnon Henri Joel, élève ingénieur à l’INP-HB · Côte d’Ivoire. <a href="#" data-wa="Bonjour, j’ai une question sur Déclic Sciences." style="color:var(--green)">Nous écrire sur WhatsApp</a></footer>
+</div>
+
+<script>
+var WA="2250546545643"; // numéro WhatsApp (indicatif 225 + numéro)
+var D={
+"3ème":{m:[],p:[]},
+"2nde C":{m:[],p:[]},
+"1ère C":{m:["Équations et inéquations du second degré","Systèmes d’équations linéaires dans ℝ² et ℝ³","Généralités sur les fonctions","Limites et continuité","Extension de la notion de limite","Dérivation","Étude et représentation graphique d’une fonction","Suites numériques","Statistique à une variable","Dénombrement","Probabilité","Géométrie analytique du plan","Barycentre","Angles orientés et trigonométrie","Vecteurs de l’espace","Orthogonalité dans l’espace","Composées de transformations du plan"],p:[]},
+"1ère D":{m:["Équations et inéquations du second degré","Systèmes d’équations linéaires dans ℝ² et ℝ³","Généralités sur les fonctions","Limites et continuité","Extension de la notion de limite","Dérivation","Étude et représentation graphique d’une fonction","Suites numériques","Statistique à une variable","Dénombrement","Probabilité","Barycentre","Angles orientés et trigonométrie","Orthogonalité dans l’espace","Composées de transformations du plan"],p:[]},
+"Tle C":{m:["Nombres complexes","Limites et continuité","Dérivabilité et étude de fonctions","Primitives","Fonctions logarithmes","Fonctions exponentielles et puissances","Calcul intégral","Suites numériques","Équations différentielles","Statistiques à deux variables","Probabilité conditionnelle et variable aléatoire","Barycentre et lignes de niveaux","Coniques","Géométrie analytique dans l’espace","Isométries du plan","Similitudes directes du plan","Nombres complexes et géométrie du plan","Divisibilité dans ℤ","PGCD et PPCM de deux entiers relatifs"],p:[]},
+"Tle D":{m:["Nombres complexes","Limites et continuité","Dérivabilité et étude de fonctions","Primitives","Fonctions logarithmes","Fonctions exponentielles et puissances","Calcul intégral","Suites numériques","Équations différentielles","Statistiques à deux variables","Probabilité conditionnelle et variable aléatoire","Nombres complexes et géométrie du plan"],p:[]}
+};
+var ELEC=["Champ électrostatique","Énergie potentielle électrostatique","Puissance et énergie électriques","Le condensateur","L’amplificateur opérationnel"],
+OPT=["Introduction à l’optique géométrique","Réflexion et réfraction de la lumière blanche","Les lentilles minces"],
+ORG1=["Généralités sur les composés organiques","Hydrocarbures saturés : les alcanes","Hydrocarbures insaturés : alcènes et alcynes","Le benzène","Pétrole et gaz naturels","Quelques composés organiques oxygénés","L’éthanol","Estérification et hydrolyse d’un ester"],
+OX=["Réactions d’oxydoréduction en solution aqueuse","Classification qualitative des couples oxydant/réducteur","Classification quantitative des couples oxydant/réducteur","Couples oxydant/réducteur en solution aqueuse. Dosage","Oxydoréduction par voie sèche","Électrolyse"],
+CINE=["Cinématique du point","Mouvement du centre d’inertie d’un solide"],
+CHP=["Mouvements dans les champs g et E uniformes","Oscillations mécaniques libres"],
+EM=["Champ magnétique","Mouvement d’une particule chargée dans un champ magnétique uniforme","Loi de Laplace"],
+ELE2=["Montages dérivateur et intégrateur","Oscillations électriques libres dans un circuit LC","Circuit RLC série en régime sinusoïdal forcé","Résonance d’intensité d’un circuit RLC série","Puissance en courant alternatif"],
+NUC=["Réactions nucléaires spontanées","Réactions nucléaires provoquées"],
+CG=["Solutions aqueuses – notion de pH","Acide fort – base forte","Acide faible – base faible","Couples acide/base – classification","Réactions acido-basiques – solutions tampons","Dosage acido-basique"];
+D["3ème"].m=["Calcul littéral","Racines carrées","Calcul numérique","Équations et inéquations du premier degré dans ℝ","Équations et inéquations du premier degré dans ℝ × ℝ","Applications affines","Statistique","Triangle rectangle","Propriétés de Thalès dans un triangle","Angles inscrits","Vecteurs","Coordonnées d’un vecteur","Équations de droites","Pyramides et cônes"];
+D["3ème"].p=["Les lentilles","Les défauts de l’œil et leurs corrections","Masse et poids d’un corps","Les forces","Équilibre d’un solide soumis à deux forces","Travail et puissance mécaniques","Énergie mécanique","Puissance et énergie électriques","Le conducteur ohmique","Électrolyse et synthèse de l’eau","Les alcanes","Oxydation des corps purs simples","Réduction des oxydes","Solutions acides, basiques et neutres"];
+D["1ère C"].p=["Travail et puissance d’une force : mouvement de translation","Travail et puissance d’une force : mouvement de rotation","Énergie cinétique","Énergie potentielle","Énergie mécanique"].concat(ELEC,OPT,ORG1,OX,["Corrosion et protection des métaux"]);
+D["1ère D"].p=["Travail et puissance d’une force constante : mouvement de translation","Énergie cinétique","Énergie potentielle","Énergie mécanique"].concat(ELEC,OPT,ORG1,OX);
+D["Tle C"].p=CINE.concat(["Interaction gravitationnelle"],CHP,EM,["Induction électromagnétique","Auto-induction"],ELE2,["Modèle ondulatoire de la lumière","Modèle corpusculaire de la lumière"],NUC,["Les alcools","Composés carbonylés : aldéhydes et cétones","Acides carboxyliques et dérivés","Fabrication d’un savon"],CG);
+D["Tle D"].p=CINE.concat(CHP,EM,["Auto-induction"],ELE2,NUC,["Les alcools","Composés carbonylés : aldéhydes et cétones","Les amines","Acides carboxyliques et dérivés","Fabrication d’un savon","Les acides α-aminés"],CG);
+D["2nde C"].p=["Le mouvement","Actions mécaniques ou forces","Équilibre d’un solide soumis à deux, puis à trois forces","Équilibre d’un solide mobile autour d’un axe fixe","Principe de l’inertie","Quantité de mouvement","Le courant électrique","Intensité d’un courant continu","Tension électrique","Étude expérimentale de quelques dipôles passifs","Étude expérimentale d’un dipôle actif. Point de fonctionnement","Le transistor : un amplificateur de courant. La chaîne électronique","L’élément chimique","Structure de l’atome","Classification périodique des éléments chimiques","Ions et molécules","Mole et grandeurs molaires","Équation-bilan d’une réaction chimique","Le chlorure de sodium solide","Solutions aqueuses ioniques","Tests d’identification de quelques ions","Solutions acides et basiques. Mesures de pH","Réaction acido-basique. Dosage"];
+var PRIX={"3ème":"1 000","Tle D":"1 500","Tle C":"2 000"};
+var NOM={"3ème":"3ème","2nde C":"Seconde C","1ère C":"Première C","1ère D":"Première D","Tle C":"Terminale C","Tle D":"Terminale D"};
+var BASE=["Cours","Devoir + corrigé","Exercices corrigés","Situations complexes"];
+var AV={"Tle D|Suites numériques":[["Cours","Cours complet",""]],"Tle D|Statistiques à deux variables":[["Cours","Cours complet",""]],"Tle D|Équations différentielles":[["Cours","Cours complet",""]],"Tle D|Nombres complexes et géométrie du plan":[["Cours","Cours complet",""]],"Tle D|Calcul intégral":[["Cours","Cours complet",""]],"Tle D|Nombres complexes":[["Cours","Cours complet",""]],"Tle D|Nombres complexes et géométrie du plan":[["Cours","Cours complet",""]],"Tle D|Fonctions logarithmes":[["Cours","Cours complet",""]],"Tle D|Fonctions exponentielles et puissances":[["Cours","Cours complet",""]],"Tle D|Primitives":[["Cours","Cours complet",""]],"Tle D|Probabilité conditionnelle et variable aléatoire":[["Cours","Cours complet",""],["Devoir + corrigé","Devoir n°1 + corrigé",""],["Devoir + corrigé","Devoir n°2 type BAC + corrigé",""],["Exercices corrigés","Fiche d’exercices corrigés",""],["Situations complexes","Situations complexes",""]],"Tle D|Dérivabilité et étude de fonctions":[["Cours","Cours complet",""],["Devoir + corrigé","Devoir n°1",""],["Devoir + corrigé","Devoir n°2 type BAC",""],["Exercices corrigés","Fiche d’exercices corrigés",""],["Situations complexes","Situations complexes",""]],"Tle D|Limites et continuité":[["Cours","Cours complet","500 F"],["Devoir + corrigé","Devoir n°1 + corrigé","500 F"],["Devoir + corrigé","Devoir n°2 type BAC + corrigé","500 F"],["Exercices corrigés","Fiche d’exercices corrigés","1 000 F"],["Situations complexes","Situations complexes",""]]};
+Object.keys(AV).forEach(function(k){if(k.indexOf("Tle D|")===0){AV["Tle C|"+k.slice(6)]=AV[k].filter(function(e){return e[0]==="Cours"})}});
+AV["Tle C|Mouvement du centre d’inertie d’un solide"]=[["Cours","Cours complet",""]];
+AV["Tle D|Mouvements dans les champs g et E uniformes"]=[["Cours","Cours complet",""]];
+AV["Tle C|Mouvements dans les champs g et E uniformes"]=[["Cours","Cours complet",""]];
+AV["Tle D|Oscillations mécaniques libres"]=[["Cours","Cours complet",""]];
+var CUR="Tle C";
+function link(t,n){return "https://wa.me/"+WA+"?text="+encodeURIComponent(t)}
+function show(lv){CUR=lv;
+ document.querySelectorAll(".tab").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.lv===lv)});
+ var pr=PRIX[lv],nom=NOM[lv],ouv=Object.keys(AV).some(function(k){return k.indexOf(lv+"|")===0}),ac=document.getElementById("acces");ac.innerHTML="";var tt=document.createElement("b");tt.textContent=pr?"Accès complet "+nom+" : "+pr+" FCFA":"Accès "+nom+" : tarif bientôt annoncé";ac.appendChild(tt);var pp=document.createElement("p");pp.style.margin="6px 0 12px";pp.textContent=ouv?"Tous les cours, devoirs, corrigés et fiches du niveau, ajoutés chapitre par chapitre.":"Contenu en préparation : l’ouverture sera annoncée.";ac.appendChild(pp);var bt=document.createElement("a");bt.className="btn";bt.href="#";if(ouv&&pr){bt.textContent="Obtenir l’accès";bt.dataset.wa="Bonjour, je veux l’accès complet "+nom+" ("+pr+" FCFA)."}else{bt.textContent="Être prévenu(e) de l’ouverture";bt.dataset.wa="Bonjour, prévenez-moi quand l’accès "+nom+" sera ouvert."}ac.appendChild(bt);
+["m","p"].forEach(function(k){
+  var el=document.getElementById(k==="m"?"maths":"pc");el.innerHTML="";if(!D[lv][k].length){el.innerHTML="<p>Programme officiel bientôt ajouté.</p>"}
+  D[lv][k].forEach(function(t){
+   var d=document.createElement("div");d.className="ch";
+   var s=document.createElement("b");s.textContent=t;d.appendChild(s);
+   var r=document.createElement("div");r.className="res";
+   var av=AV[lv+"|"+t]||[],seen={};function add(ok,n,lab,pr){var a=document.createElement("a");a.href="#";if(ok){a.className="ok";a.textContent="✓ "+lab;a.dataset.wa="Bonjour, je veux : "+lab+" – "+t+" ("+lv+")."}else{a.className="soon";a.textContent=n+" · bientôt";a.dataset.wa="Bonjour, prévenez-moi quand « "+n+" – "+t+" ("+lv+") » sera disponible."}r.appendChild(a)}av.forEach(function(e){seen[e[0]]=1;add(true,e[0],e[1],e[2])});BASE.forEach(function(n){if(!seen[n])add(false,n)});
+   d.appendChild(r);el.appendChild(d)})
+ });
+ bind()
+}
+function bind(){document.querySelectorAll("[data-wa]").forEach(function(a){a.href=link(a.dataset.wa);a.target="_blank";a.rel="noopener"})}
+var T=document.getElementById("tabs");
+Object.keys(D).forEach(function(lv){var b=document.createElement("button");b.className="tab";b.textContent=lv;b.dataset.lv=lv;b.onclick=function(){show(lv)};T.appendChild(b)});
+show("Tle C");
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+if(!window.supabase){$("msg").textContent="Connexion indisponible. Vérifie ton internet puis recharge la page.";$("login").onsubmit=function(e){e.preventDefault()};return}
+var sb=window.supabase.createClient("https://kusnpztebjlvaafhqfvo.supabase.co","sb_publishable_mOFWFfrf04el_TPvkjmMsQ_Kilg5cBB");
+var NIV={"3eme":"3ème","tle-c":"Terminale C","tle-d":"Terminale D"};
+function el(tag,txt){var e=document.createElement(tag);e.textContent=txt;return e}
+async function afficher(){
+  var s=(await sb.auth.getSession()).data.session;
+  $("login").hidden=!!s;$("espace").hidden=!s;$("liste").innerHTML="";$("msg").textContent="";
+  if(!s)return;
+  $("msg").textContent="Chargement…";
+  var r=await sb.from("acces").select("niveau");
+  if(r.error){$("msg").textContent="Erreur de chargement. Réessaie.";return}
+  if(!r.data.length){$("msg").textContent="Ton accès n’est pas encore activé. Écris-nous sur WhatsApp.";return}
+  for(var a of r.data){
+    $("liste").appendChild(el("h3",NIV[a.niveau]));
+    var f=await sb.storage.from("cours").list(a.niveau,{limit:500,sortBy:{column:"name",order:"asc"}});
+    var files=(f.data||[]).filter(function(x){return x.id});
+    if(!files.length){$("liste").appendChild(el("p",f.error?"Erreur de chargement.":"Aucun cours déposé pour le moment."));continue}
+    files.forEach(function(x){
+      var chemin=a.niveau+"/"+x.name,b=el("button","📄 "+x.name.replace(/\.pdf$/i,"").replace(/[-_]/g," "));
+      b.onclick=async function(){
+        $("msg").textContent="Ouverture…";
+        var u=await sb.storage.from("cours").createSignedUrl(chemin,600);
+        if(u.error){$("msg").textContent="Impossible d’ouvrir ce fichier.";return}
+        $("msg").textContent="";location.href=u.data.signedUrl;
+      };
+      $("liste").appendChild(b);
+    });
+  }
+  $("msg").textContent="";
+}
+$("login").onsubmit=async function(e){
+  e.preventDefault();$("msg").textContent="Connexion…";
+  var r=await sb.auth.signInWithPassword({email:$("mail").value.trim(),password:$("mdp").value});
+  if(r.error){$("msg").textContent="E-mail ou mot de passe incorrect, ou problème de connexion.";return}
+  $("mdp").value="";afficher();
+};
+$("sortir").onclick=async function(){await sb.auth.signOut();afficher()};
+afficher();
+})();
+</script>
+</body>
+</html>
